@@ -1,91 +1,349 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="Mrinmoy Saha Roddur's Personal Website">
-    <meta name="author" content="Mrinmoy Saha Roddur">
-
-    <title>Mrinmoy Saha Roddur</title>
-
-    <!-- Bootstrap core CSS -->
-    <!--link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"-->
-    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Custom styles for this template -->
-    <link href="style.css" rel="stylesheet">
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mrinmoy Saha Roddur</title>
+<meta name="description" content="Mrinmoy Saha Roddur — PhD candidate in Computer Science at UIUC, designing combinatorial optimization algorithms for cancer genomics.">
+<meta name="author" content="Mrinmoy Saha Roddur">
+<meta property="og:title" content="Mrinmoy Saha Roddur">
+<meta property="og:description" content="PhD candidate in Computer Science at UIUC. Algorithms for cancer genomics: focal oncogene amplification, tumor phylogenetics, single-cell sequencing.">
+<meta property="og:type" content="profile">
+<meta property="og:image" content="https://roddur.github.io/me.png">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <div class="d-flex" id="wrapper">
+<div class="wrap">
 
-        <!-- Sidebar -->
-        <div id="page-content-wrapper">
-            <div class="container-fluid center" id='AboutMe'>
-                <img class="rounded-circle img-fluid mx-auto d-block py-5" src="me.png">
-                <h2>
-                    Hi, I'm Mrinmoy Saha Roddur
-                </h2>
-                <p>
-                    I'm currently working as a lecturer in CSE at Southeasat University. I've
-                    completed my B.Sc Engg. from Bangladesh University of Engineering & Technology, and worked on
-                    numerous projects on different platforms. I'm mostly passionate about Bioinformatics. Rather than using traditional and straightforward approach
-                    in problem sloving, I always try to improve by exploring newer methods and technologies. I always
-                    try to stay updated in my field and I prefer to work on newer and unconventional problems, which
-                    gives me the opportunity to think and find something new. 
-                </p>
-
-                <p> 
-                    Apart froma academic activities, I love to read, enjoy music or watch movies in my leisure time. 
-                    I am a Linux enthusiast, and I consider myself as a member of the FOSS community. Though I don't deny the necessity of commercial tools,
-                    I believe all non-professional and personal-use softwares and tools should be free and open-source.
-                </p>
-
-
-                <p> 
-                    <strong>
-                        From this August (Fall 2020), I'll be joining as a grad student at the Department of Computer Science, University of Illinois at Urbana-Champaign. 
-                    </strong> 
-                </p>
-            </div>
-
-            <div id="page-content-wrapper" class="container-fluid center">
-                <p> <Strong> You can download my CV from here.</Strong></p>
-                <a class="btn btn-primary" href="CV.pdf" role="button">CV of Mrinmoy Saha Roddur</a>
-
-            </div>
-            
-            <!--div class="container-fluid center" id='Accomplishments'>
-                <img class="rounded-circle img-fluid mx-auto d-block py-5" src="me.png">
-                <h2>
-                    Accomplishments
-                </h2>
-
-            </div>
-            <div class="container-fluid center" id='Projects'>
-                <img class="rounded-circle img-fluid mx-auto d-block py-5" src="me.png">
-                <h2>
-                    Notable Academic Projects
-                </h2>
-
-            </div-->
-
-        </div>
-        <!-- /#page-content-wrapper -->
-
+<header>
+  <div class="id">
+    <img src="me.png" alt="Mrinmoy Saha Roddur">
+    <div>
+      <h1>Mrinmoy Saha Roddur</h1>
+      <p class="tagline">Computational biologist. I reconstruct how tumors evolve, diversify, and spread &mdash; from bulk, long-read, and single-cell sequencing data.</p>
     </div>
-    <!-- /#wrapper -->
+  </div>
 
-    <!-- Bootstrap core JavaScript -->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.bundle.min.js"></script>
+  <ul class="links">
+    
+    <li><a href="mailto:mrinmoy.roddur@gmail.com">mrinmoy.roddur@gmail.com</a></li>
+    <li><a href="mailto:mroddur2@illinois.edu">mroddur2@illinois.edu</a></li>
+    <li><a href="CV.pdf">CV (PDF)</a></li>
+    <li><a href="https://scholar.google.com/citations?user=6Ygn-rwAAAAJ&amp;hl=en">Google&nbsp;Scholar</a></li>
+    <li><a href="https://github.com/roddur">GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/roddur96/">LinkedIn</a></li>
+  </ul>
 
-    <!-- Menu Toggle Script -->
+  <p class="status"><strong>On the job market.</strong> Available from December 2026 for research faculty and industry research positions.</p>
+</header>
 
+<section id="about">
+  <h2>About</h2>
+  <p>I work on how tumors evolve &mdash; how they restructure their genomes and amplify oncogenes, diversify into genetically distinct subpopulations within a single patient, and spread from one organ to another. None of it is observed directly. It has to be reconstructed from sequencing data, and I build the methods that do the reconstructing.</p>
+  <p>My current focus is <strong>focal oncogene amplification</strong>: extrachromosomal DNA and breakage&ndash;fusion&ndash;bridge cycles, two of the most aggressive routes to drug resistance. I work across bulk whole-genome, long-read, and single-cell sequencing, on patient cohorts in lung, prostate, breast, and ovarian cancer and in acute myeloid leukemia.</p>
+  <p>PhD candidate at the University of Illinois Urbana-Champaign, advised by <a href="https://www.el-kebir.net/">Mohammed El-Kebir</a>. Previously B.Sc. at the Bangladesh University of Engineering and Technology, and lecturer at Southeast University, Dhaka.</p>
+</section>
+
+</div>
+
+<div class="wrap wrap--wide">
+<section id="research">
+  <h2>Research</h2>
+
+  <!-- ============ ecDNA + BFB ============ -->
+  <div class="topic">
+    <figure>
+      <svg viewBox="0 0 320 268" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: extrachromosomal DNA segregating unequally into daughter cells, and the breakage-fusion-bridge cycle producing inverted amplifications.">
+        <defs>
+          <marker id="arwA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0,1 L9,5 L0,9 z" fill="var(--faint)"/>
+          </marker>
+        </defs>
+
+        <!-- ecDNA panel -->
+        <text x="14" y="19" fill="var(--text)" font-family="Inter,sans-serif" font-size="11" font-weight="600">ecDNA</text>
+
+        <rect x="26" y="39" width="14" height="58" rx="7" fill="var(--chrom)"/>
+        <rect x="26" y="64" width="14" height="6" fill="var(--bg)"/>
+
+        <line x1="50" y1="68" x2="72" y2="68" stroke="var(--faint)" stroke-width="1.5" marker-end="url(#arwA)"/>
+
+        <g fill="none" stroke="var(--accent)" stroke-width="3">
+          <circle cx="94" cy="56" r="8"/>
+          <circle cx="115" cy="63" r="6"/>
+          <circle cx="97" cy="80" r="6.5"/>
+          <circle cx="117" cy="84" r="5"/>
+        </g>
+
+        <line x1="134" y1="68" x2="156" y2="68" stroke="var(--faint)" stroke-width="1.5" marker-end="url(#arwA)"/>
+
+        <circle cx="196" cy="68" r="26" fill="none" stroke="var(--rule)" stroke-width="1.5" stroke-dasharray="3 3"/>
+        <circle cx="196" cy="68" r="6" fill="none" stroke="var(--accent)" stroke-width="2.5"/>
+
+        <circle cx="268" cy="68" r="26" fill="none" stroke="var(--rule)" stroke-width="1.5" stroke-dasharray="3 3"/>
+        <g fill="none" stroke="var(--accent)" stroke-width="2.5">
+          <circle cx="258" cy="58" r="5"/>
+          <circle cx="276" cy="63" r="4.5"/>
+          <circle cx="259" cy="77" r="4.5"/>
+          <circle cx="277" cy="79" r="4"/>
+        </g>
+
+        <text x="232" y="113" fill="var(--muted)" font-family="Inter,sans-serif" font-size="9.5" text-anchor="middle">unequal segregation</text>
+
+        <line x1="14" y1="136" x2="306" y2="136" stroke="var(--rule)" stroke-width="1" stroke-dasharray="4 4"/>
+
+        <!-- BFB panel -->
+        <text x="14" y="160" fill="var(--text)" font-family="Inter,sans-serif" font-size="11" font-weight="600">BFB cycle</text>
+
+        <!-- stage 1: break -->
+        <polygon points="24,174 92,174 100,180.5 92,187 24,187" fill="var(--chrom)"/>
+        <path d="M106,171 l6,5 l-6,5 l6,5" fill="none" stroke="var(--site-m1)" stroke-width="2"/>
+        <text x="124" y="184" fill="var(--muted)" font-family="Inter,sans-serif" font-size="9.5">break</text>
+
+        <!-- stage 2: fuse into inverted repeat -->
+        <polygon points="24,208 92,208 100,214.5 92,221 24,221" fill="var(--chrom)"/>
+        <polygon points="178,208 110,208 102,214.5 110,221 178,221" fill="var(--accent)"/>
+        <text x="190" y="218" fill="var(--muted)" font-family="Inter,sans-serif" font-size="9.5">fuse</text>
+
+        <!-- stage 3: amplified inverted repeats -->
+        <polygon points="24,242 68,242 76,248.5 68,255 24,255" fill="var(--chrom)"/>
+        <polygon points="140,242 96,242 88,248.5 96,255 140,255" fill="var(--accent)"/>
+        <polygon points="148,242 192,242 200,248.5 192,255 148,255" fill="var(--chrom)"/>
+        <polygon points="264,242 220,242 212,248.5 220,255 264,255" fill="var(--accent)"/>
+        <text x="274" y="252" fill="var(--muted)" font-family="Inter,sans-serif" font-size="9.5">amplify</text>
+      </svg>
+      <figcaption>Two routes to focal oncogene amplification: circular ecDNA that segregates unequally at mitosis, and breakage&ndash;fusion&ndash;bridge cycles that build inverted repeats on the chromosome.</figcaption>
+    </figure>
+    <div>
+      <h3>Focal oncogene amplification<span class="badge">Current</span></h3>
+      <p>Some of the most aggressive tumors amplify oncogenes not by duplicating them in place, but by restructuring the genome &mdash; spinning copies off onto circular <strong>extrachromosomal DNA</strong>, or repeatedly breaking and refusing chromosome ends in <strong>breakage&ndash;fusion&ndash;bridge cycles</strong>. Because ecDNA carries no centromere, it segregates randomly at mitosis, letting a tumor swing its oncogene dosage far faster than chromosomal inheritance allows &mdash; much of why these tumors escape treatment.</p>
+      <p>Both mechanisms leave repetitive signatures that conventional copy-number callers cannot resolve. I develop methods to reconstruct them from bulk and single-cell DNA sequencing, trace how they evolve under therapy, and quantify their contribution to cancer cell fitness.</p>
+    </div>
+  </div>
+
+  <!-- ============ MACH2 ============ -->
+  <div class="topic">
+    <figure>
+      <svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: a tumor clone tree whose nodes are colored by anatomical site, with dashed edges marking migrations between sites.">
+        <g stroke="var(--rule)" stroke-width="2" fill="none">
+          <line x1="150" y1="32" x2="85" y2="98"/>
+          <line x1="85" y1="98" x2="120" y2="164"/>
+        </g>
+        <g stroke="var(--muted)" stroke-width="2.4" stroke-dasharray="5 4" fill="none">
+          <line x1="150" y1="32" x2="228" y2="98"/>
+          <line x1="85" y1="98" x2="42" y2="164"/>
+          <line x1="228" y1="98" x2="262" y2="164"/>
+        </g>
+
+        <circle cx="150" cy="32" r="12" fill="var(--site-p)"/>
+        <circle cx="85"  cy="98" r="12" fill="var(--site-p)"/>
+        <circle cx="228" cy="98" r="12" fill="var(--site-m1)"/>
+        <circle cx="42"  cy="164" r="12" fill="var(--site-m1)"/>
+        <circle cx="120" cy="164" r="12" fill="var(--site-p)"/>
+        <circle cx="262" cy="164" r="12" fill="var(--site-m2)"/>
+
+        <g font-family="Inter,sans-serif" font-size="9.5" fill="var(--muted)">
+          <circle cx="20" cy="207" r="5" fill="var(--site-p)"/>
+          <text x="31" y="210.5">primary</text>
+
+          <circle cx="93" cy="207" r="5" fill="var(--site-m1)"/>
+          <text x="104" y="210.5">met 1</text>
+
+          <circle cx="155" cy="207" r="5" fill="var(--site-m2)"/>
+          <text x="166" y="210.5">met 2</text>
+
+          <line x1="216" y1="207" x2="238" y2="207" stroke="var(--muted)" stroke-width="2.4" stroke-dasharray="5 4"/>
+          <text x="244" y="210.5">migration</text>
+        </g>
+      </svg>
+      <figcaption>A clone tree annotated with anatomical sites. Dashed edges are migrations; many distinct labelings can explain the same tree equally parsimoniously.</figcaption>
+    </figure>
+    <div>
+      <h3>Migration histories of metastatic cancers</h3>
+      <p>Metastasis is what makes cancer lethal, but the route a tumor took through the body &mdash; which site seeded which, and in what order &mdash; is never observed. It has to be read back out of the clonal phylogeny, and whether metastases seed each other or all descend from the primary changes how the disease is understood and treated.</p>
+      <p>Existing methods report one "most likely" route, hiding how much ambiguity the data actually leaves. <strong>MACH2</strong> recovers <em>every</em> migration history the data supports equally well. It outperforms existing methods on simulated and real lung, prostate, breast, and ovarian cancer cohorts. Published in <em>Nature Methods</em>.</p>
+    </div>
+  </div>
+
+  <!-- ============ TRIBAL ============ -->
+  <div class="topic">
+    <figure>
+      <svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: a B cell lineage tree with nodes colored by antibody isotype and diamonds along the branches marking somatic hypermutation events.">
+        <g stroke="var(--rule)" stroke-width="2" fill="none">
+          <line x1="150" y1="30" x2="85" y2="97"/>
+          <line x1="150" y1="30" x2="225" y2="97"/>
+          <line x1="85" y1="97" x2="45" y2="166"/>
+          <line x1="85" y1="97" x2="120" y2="166"/>
+          <line x1="225" y1="97" x2="255" y2="166"/>
+        </g>
+
+        <g fill="var(--text)">
+          <rect x="124" y="48" width="6" height="6" transform="rotate(45 127 51)"/>
+          <rect x="101" y="72" width="6" height="6" transform="rotate(45 104 75)"/>
+          <rect x="177" y="52" width="6" height="6" transform="rotate(45 180 55)"/>
+          <rect x="203" y="75" width="6" height="6" transform="rotate(45 206 78)"/>
+          <rect x="66"  y="120" width="6" height="6" transform="rotate(45 69 123)"/>
+          <rect x="52"  y="145" width="6" height="6" transform="rotate(45 55 148)"/>
+          <rect x="99"  y="127" width="6" height="6" transform="rotate(45 102 130)"/>
+          <rect x="237" y="127" width="6" height="6" transform="rotate(45 240 130)"/>
+        </g>
+
+        <circle cx="150" cy="30"  r="12" fill="var(--site-p)"/>
+        <circle cx="85"  cy="97"  r="12" fill="var(--site-p)"/>
+        <circle cx="225" cy="97"  r="12" fill="var(--site-m1)"/>
+        <circle cx="45"  cy="166" r="12" fill="var(--site-p)"/>
+        <circle cx="120" cy="166" r="12" fill="var(--site-m1)"/>
+        <circle cx="255" cy="166" r="12" fill="var(--site-m2)"/>
+
+        <g font-family="Inter,sans-serif" font-size="9.5" fill="var(--muted)">
+          <circle cx="20" cy="203" r="5" fill="var(--site-p)"/>
+          <text x="31" y="206.5">IgM</text>
+
+          <circle cx="72" cy="203" r="5" fill="var(--site-m1)"/>
+          <text x="83" y="206.5">IgG</text>
+
+          <circle cx="124" cy="203" r="5" fill="var(--site-m2)"/>
+          <text x="135" y="206.5">IgA</text>
+
+          <rect x="177" y="200" width="6" height="6" transform="rotate(45 180 203)" fill="var(--text)"/>
+          <text x="191" y="206.5">hypermutation</text>
+        </g>
+      </svg>
+      <figcaption>A B cell lineage tree. Node color is the antibody isotype, changing at class switch events; diamonds along branches are somatic hypermutations.</figcaption>
+    </figure>
+    <div>
+      <h3>B cell clonal lineage trees</h3>
+      <p>An antibody response is evolution compressed into weeks: B cells mutate their antibody genes, get selected on binding affinity, and switch isotype to change the antibody's function. Reconstructing that history matters for vaccine response, autoimmunity, and B cell malignancies.</p>
+      <p>Most lineage methods read only the mutations and discard the isotype switches. <strong>TRIBAL</strong> uses both, from single-cell RNA sequencing data, recovering the expected trends of affinity maturation in a model system. Published in <em>Cell Genomics</em>.</p>
+    </div>
+  </div>
+</section>
+</div>
+
+<div class="wrap">
+
+<section id="expertise">
+  <h2>Data &amp; Expertise</h2>
+  <div class="cols">
+    <div>
+      <h4>Sequencing data</h4>
+      <ul>
+        <li>Bulk whole-genome &amp; whole-exome</li>
+        <li>Long-read sequencing</li>
+        <li>Single-cell DNA (MissionBio Tapestri)</li>
+        <li>Single-cell RNA</li>
+        <li>B cell receptor repertoires</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Biological domains</h4>
+      <ul>
+        <li>Intratumoral heterogeneity</li>
+        <li>Clonal architecture &amp; tumor phylogenetics</li>
+        <li>Focal amplification: ecDNA, BFB cycles</li>
+        <li>Copy-number &amp; structural variation</li>
+        <li>Metastatic dissemination</li>
+        <li>Antibody affinity maturation</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Tooling</h4>
+      <ul>
+        <li>Python, R, C++, Bash</li>
+        <li>PyTorch, scikit-learn, pandas</li>
+        <li>Nextflow, Snakemake, Git</li>
+        <li>Docker, Linux / HPC clusters</li>
+        <li>SAMtools, IGV</li>
+        <li>Gurobi, NetworkX</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="software">
+  <h2>Software</h2>
+  <div class="tool">
+    <h3><a href="https://github.com/elkebir-group/MACH2">MACH2</a></h3><span class="where">Python, Gurobi</span>
+    <p>Enumerates the full space of optimal migration histories for metastatic cancers via integer linear programming.</p>
+  </div>
+  <div class="tool">
+    <h3><a href="https://github.com/elkebir-group/TRIBAL">TRIBAL</a></h3><span class="where">Python</span>
+    <p>Isotype-aware reconstruction of B cell clonal lineage trees from single-cell sequencing data.</p>
+  </div>
+</section>
+
+<section id="publications">
+  <h2>Publications</h2>
+
+  <h3 class="group">Selected</h3>
+
+  <div class="pub">
+    <span class="authors"><span class="me">M.S. Roddur</span>, V. Ramavarapu, A. Bunkum, A. Huebner, R. Minyev, N. McGranahan, S. Zaccaria, and M. El-Kebir.</span>
+    <span class="title">Characterizing the Solution Space of Migration Histories of Metastatic Cancers with MACH2.</span>
+    <div class="pills"><span class="pill">RECOMB 2025</span><span class="pill pill--strong">Nature Methods (in press)</span></div>
+  </div>
+
+  <div class="pub">
+    <span class="authors">L.L. Weber, D. Reiman, <span class="me">M.S. Roddur</span>, Y. Qi, M. El-Kebir, and A.A. Khan.</span>
+    <span class="title">Isotype-aware Inference of B cell Clonal Lineage Trees from Single-cell Sequencing Data.</span>
+    <div class="pills"><span class="pill">Cell Genomics 4.9 (2024)</span><span class="pill">ext. of RECOMB 2024</span></div>
+  </div>
+
+  <div class="pub">
+    <span class="authors"><span class="me">M.S. Roddur</span>, S. Snir, and M. El-Kebir.</span>
+    <span class="title">Enforcing Temporal Consistency in Migration History Inference.</span>
+    <div class="pills"><span class="pill">J. Computational Biology 31(5), 396&ndash;415</span><span class="pill">ext. of WABI 2023</span></div>
+  </div>
+
+  <div class="pub">
+    <span class="authors">L.L. Weber, D. Reiman, <span class="me">M.S. Roddur</span>, Y. Qi, M. El-Kebir, and A.A. Khan.</span>
+    <span class="title">TRIBAL: Tree Inference of B Cell Clonal Lineages.</span>
+    <div class="pills"><span class="pill">RECOMB 2024</span></div>
+  </div>
+
+  <div class="pub">
+    <span class="authors"><span class="me">M.S. Roddur</span>, S. Snir, and M. El-Kebir.</span>
+    <span class="title">Inferring Temporally Consistent Migration Histories.</span>
+    <div class="pills"><span class="pill">WABI 2023</span></div>
+  </div>
+
+  <h3 class="group">Earlier work</h3>
+
+  <div class="pub">
+    <span class="authors">J. Willson, <span class="me">M.S. Roddur</span>, B. Liu, P. Zaharias, and T. Warnow.</span>
+    <span class="title">DISCO: Species Tree Inference Using Multi-Copy Gene Family Tree Decomposition.</span>
+    <div class="pills"><span class="pill">Systematic Biology 71.3 (2022), 610&ndash;629</span></div>
+  </div>
+
+  <div class="pub">
+    <span class="authors">J. Willson, <span class="me">M.S. Roddur</span>, and T. Warnow.</span>
+    <span class="title">Comparing Methods for Species Tree Estimation With Gene Duplication and Loss.</span>
+    <div class="pills"><span class="pill">AlCoB 2021</span></div>
+  </div>
+</section>
+
+<section id="teaching">
+  <h2>Teaching</h2>
+  <div class="teach">
+    <span class="role">Graduate Teaching Assistant</span>, University of Illinois Urbana-Champaign<br>
+    <span class="detail">Computational Cancer Genomics &middot; Data Structures</span>
+  </div>
+  <div class="teach">
+    <span class="role">Lecturer</span>, Southeast University, Dhaka &nbsp;<span class="detail">2019&ndash;2020</span><br>
+    <span class="detail">Data Structures &middot; Algorithms &middot; Machine Learning &middot; Probability</span>
+  </div>
+</section>
+
+<footer>
+  <span><a href="mailto:mroddur2@illinois.edu">mroddur2@illinois.edu</a> &middot; Urbana, Illinois</span>
+  <span>Last updated August 2026</span>
+</footer>
+
+</div>
 </body>
-
 </html>
