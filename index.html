@@ -123,6 +123,7 @@
       <h3>Focal oncogene amplification<span class="badge">Current</span></h3>
       <p>Some of the most aggressive tumors amplify oncogenes not by duplicating them in place, but by restructuring the genome &mdash; spinning copies off onto circular <strong>extrachromosomal DNA</strong>, or repeatedly breaking and refusing chromosome ends in <strong>breakage&ndash;fusion&ndash;bridge cycles</strong>. Because ecDNA carries no centromere, it segregates randomly at mitosis, letting a tumor swing its oncogene dosage far faster than chromosomal inheritance allows &mdash; much of why these tumors escape treatment.</p>
       <p>Both mechanisms leave repetitive signatures that conventional copy-number callers cannot resolve. I develop methods to reconstruct them from bulk and single-cell DNA sequencing, trace how they evolve under therapy, and quantify their contribution to cancer cell fitness.</p>
+      <p>My most recent method, <strong>TraceBFB</strong> (submitted), reconstructs the series of breakage&ndash;fusion&ndash;bridge cycles behind an amplicon, including the deletions and translocations between cycles that earlier methods leave out.</p>
     </div>
   </div>
 
@@ -268,6 +269,10 @@
 <section id="software">
   <h2>Software</h2>
   <div class="tool">
+    <h3><a href="https://github.com/elkebir-group/TraceBFB">TraceBFB</a></h3><span class="where">Python, C++</span>
+    <p>Reconstructs breakage&ndash;fusion&ndash;bridge histories, with fold-back deletions and translocations, from assembled tumor sequences and breakpoint graphs.</p>
+  </div>
+  <div class="tool">
     <h3><a href="https://github.com/elkebir-group/MACH2">MACH2</a></h3><span class="where">Python, Gurobi</span>
     <p>Enumerates the full space of optimal migration histories for metastatic cancers via integer linear programming.</p>
   </div>
@@ -279,6 +284,14 @@
 
 <section id="publications">
   <h2>Publications</h2>
+
+  <h3 class="group">Under review</h3>
+
+  <div class="pub">
+    <span class="authors"><span class="me">M.S. Roddur</span> and M. El-Kebir.</span>
+    <span class="title">TraceBFB: Reconstructing Parsimonious Deletion- and Translocation-Aware Breakage&ndash;Fusion&ndash;Bridge Histories.</span>
+    <div class="pills"><span class="pill">Submitted 2026</span></div>
+  </div>
 
   <h3 class="group">Selected</h3>
 
@@ -341,7 +354,7 @@
 
 <footer>
   <span><a href="mailto:mroddur2@illinois.edu">mroddur2@illinois.edu</a> &middot; Urbana, Illinois</span>
-  <span>Last updated August 2026</span>
+  <span>Last updated December 2026</span>
 </footer>
 
 </div>
