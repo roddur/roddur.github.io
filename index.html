@@ -4,21 +4,45 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mrinmoy Saha Roddur</title>
-<meta name="description" content="Mrinmoy Saha Roddur, PhD candidate in Computer Science at UIUC, designing combinatorial optimization algorithms for cancer genomics.">
+<meta name="description" content="Mrinmoy Saha Roddur, PhD candidate at the University of Illinois Urbana-Champaign. Computational methods for cancer genomics: genome rearrangements and metastatic migration histories.">
 <meta name="author" content="Mrinmoy Saha Roddur">
 <meta property="og:title" content="Mrinmoy Saha Roddur">
-<meta property="og:description" content="PhD candidate in Computer Science at UIUC. Algorithms for cancer genomics: focal oncogene amplification, tumor phylogenetics, single-cell sequencing.">
+<meta property="og:description" content="PhD candidate at UIUC. Computational methods for cancer genomics: genome rearrangements, metastatic migration histories, and phylogenetics.">
+<meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14151a" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="profile">
 <meta property="og:image" content="https://roddur.github.io/me.jpg">
-<link rel="icon" href="data:,">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%230d6a63'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='34' fill='%23fff'%3EMR%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 
-<div class="wrap">
+<a class="skip" href="#about">Skip to content</a>
+
+<nav class="topnav" aria-label="Sections">
+  <div class="topnav__inner">
+    <a class="topnav__name" href="#top">M. S. Roddur</a>
+    <ul class="topnav__links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#software">Software</a></li>
+      <li><a href="#talks">Talks</a></li>
+      <li><a href="#expertise">Expertise</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+    </ul>
+    <button class="theme-toggle" type="button" aria-label="Switch color theme" title="Switch color theme">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+    </button>
+  </div>
+</nav>
+
+<main class="wrap" id="top">
 
 <header>
   <div class="id">
@@ -30,10 +54,9 @@
   </div>
 
   <ul class="links">
-    
+    <li><a class="btn" href="CV.pdf">CV <span class="btn__sub">PDF</span></a></li>
     <li><a href="mailto:mrinmoy.roddur@gmail.com">mrinmoy.roddur@gmail.com</a></li>
     <li><a href="mailto:mroddur2@illinois.edu">mroddur2@illinois.edu</a></li>
-    <li><a href="CV.pdf">CV (PDF)</a></li>
     <li><a href="https://scholar.google.com/citations?user=6Ygn-rwAAAAJ&amp;hl=en">Google&nbsp;Scholar</a></li>
     <li><a href="https://github.com/roddur">GitHub</a></li>
     <li><a href="https://www.linkedin.com/in/roddur96/">LinkedIn</a></li>
@@ -48,9 +71,6 @@
   <p>PhD candidate at the <a href="https://siebelschool.illinois.edu/">Siebel School of Computing and Data Science, University of Illinois Urbana-Champaign</a>, advised by <a href="https://www.el-kebir.net/">Mohammed El-Kebir</a>. Previously B.Sc. at the <a href="https://cse.buet.ac.bd/">Department of Computer Science and Engineering, Bangladesh University of Engineering and Technology</a>, where I completed my undergraduate thesis with <a href="https://cse.buet.ac.bd/faculty/faculty_detail/bayzid">Md. Shamsuzzoha Bayzid</a>.</p>
 </section>
 
-</div>
-
-<div class="wrap wrap--wide">
 <section id="research">
   <h2>Research</h2>
 
@@ -315,9 +335,6 @@
     </div>
   </div>
 </section>
-</div>
-
-<div class="wrap">
 
 <section id="publications">
   <h2>Publications</h2>
@@ -400,35 +417,59 @@
 <section id="talks">
   <h2>Talks &amp; Peer Review</h2>
   <h3 class="group">Talks</h3>
-  <div class="teach">
-    <span class="role">BCB Mini-Conference</span><br>
-    <span class="detail">Urbana, IL &middot; March 7, 2026</span>
-  </div>
-  <div class="teach">
-    <span class="role">Computational Genomics Summer Institute (CGSI)</span><br>
-    <span class="detail">Lightning talk &middot; Los Angeles, CA &middot; July 18, 2024</span>
-  </div>
-  <div class="teach">
-    <span class="role">CSL Student Conference</span><br>
-    <span class="detail"><strong>Oral presentation award</strong> &middot; Urbana, IL &middot; February 16, 2024</span>
-  </div>
-  <div class="teach">
-    <span class="role">Workshop on Algorithms in Bioinformatics (WABI)</span><br>
-    <span class="detail">Houston, TX &middot; September 4, 2023</span>
-  </div>
-  <div class="teach">
-    <span class="role">NCI Spring School on Algorithmic Cancer Biology (SSACB)</span><br>
-    <span class="detail">Lightning talk &middot; Bethesda, MD &middot; March 15, 2023</span>
-  </div>
+  <ul class="entries">
+  <li class="entry">
+    <div>
+      <span class="entry__what">BCB Mini-Conference</span>
+      <span class="entry__meta">Urbana, IL</span>
+    </div>
+    <span class="entry__when">March 7, 2026</span>
+  </li>
+  <li class="entry">
+    <div>
+      <span class="entry__what">Computational Genomics Summer Institute (CGSI)</span>
+      <span class="entry__meta">Lightning talk &middot; Los Angeles, CA</span>
+    </div>
+    <span class="entry__when">July 18, 2024</span>
+  </li>
+  <li class="entry">
+    <div>
+      <span class="entry__what">CSL Student Conference</span>
+      <span class="award">Oral presentation award</span>
+      <span class="entry__meta">Urbana, IL</span>
+    </div>
+    <span class="entry__when">February 16, 2024</span>
+  </li>
+  <li class="entry">
+    <div>
+      <span class="entry__what">Workshop on Algorithms in Bioinformatics (WABI)</span>
+      <span class="entry__meta">Houston, TX</span>
+    </div>
+    <span class="entry__when">September 4, 2023</span>
+  </li>
+  <li class="entry">
+    <div>
+      <span class="entry__what">NCI Spring School on Algorithmic Cancer Biology (SSACB)</span>
+      <span class="entry__meta">Lightning talk &middot; Bethesda, MD</span>
+    </div>
+    <span class="entry__when">March 15, 2023</span>
+  </li>
+  </ul>
   <h3 class="group">Peer review</h3>
-  <div class="teach">
-    <span class="role">Conferences</span><br>
-    <span class="detail">RECOMB 2025, 2026, 2027 &middot; WABI 2025</span>
-  </div>
-  <div class="teach">
-    <span class="role">Journals</span><br>
-    <span class="detail"><em>Frontiers in Bioinformatics</em></span>
-  </div>
+  <ul class="entries">
+  <li class="entry">
+    <div>
+      <span class="entry__what">Conferences</span>
+      <span class="entry__meta">RECOMB 2025, 2026, 2027 &middot; WABI 2025</span>
+    </div>
+  </li>
+  <li class="entry">
+    <div>
+      <span class="entry__what">Journals</span>
+      <span class="entry__meta"><em>Frontiers in Bioinformatics</em></span>
+    </div>
+  </li>
+  </ul>
 </section>
 
 <section id="expertise">
@@ -457,12 +498,12 @@
     <div>
       <h4>Tooling</h4>
       <ul>
-        <li>Languages: Python, R, C++, Bash</li>
-        <li>Proof assistants: Lean, Rocq</li>
-        <li>Libraries: PyTorch, scikit-learn, pandas, matplotlib, seaborn, SAMtools, Gurobi, NetworkX</li>
-        <li>Workflows &amp; version control: Nextflow, Snakemake, Git</li>
-        <li>Infrastructure: Docker, Linux / HPC clusters</li>
-        <li>AI coding agents: Claude Code, Codex, Antigravity</li>
+        <li><span class="label">Languages</span> Python, R, C++, Bash</li>
+        <li><span class="label">Proof assistants</span> Lean, Rocq</li>
+        <li><span class="label">Libraries</span> PyTorch, scikit-learn, pandas, matplotlib, seaborn, SAMtools, Gurobi, NetworkX</li>
+        <li><span class="label">Workflows &amp; version control</span> Nextflow, Snakemake, Git</li>
+        <li><span class="label">Infrastructure</span> Docker, Linux / HPC clusters</li>
+        <li><span class="label">AI coding agents</span> Claude Code, Codex, Antigravity</li>
       </ul>
     </div>
   </div>
@@ -470,14 +511,22 @@
 
 <section id="teaching">
   <h2>Teaching</h2>
-  <div class="teach">
-    <span class="role">Graduate Teaching Assistant</span>, University of Illinois Urbana-Champaign<br>
-    <span class="detail">Computational Cancer Genomics &middot; Introduction to Bioinformatics &middot; Data Structures</span>
-  </div>
-  <div class="teach">
-    <span class="role">Lecturer</span>, Southeast University, Dhaka &nbsp;<span class="detail">2019&ndash;2020</span><br>
-    <span class="detail">Data Structures &middot; Algorithms &middot; Machine Learning &middot; Probability</span>
-  </div>
+  <ul class="entries">
+  <li class="entry">
+    <div>
+      <span class="entry__what">Graduate Teaching Assistant</span>
+      <span class="entry__meta">University of Illinois Urbana-Champaign<br>Computational Cancer Genomics &middot; Introduction to Bioinformatics &middot; Data Structures</span>
+    </div>
+    <span class="entry__when">2020&ndash;present</span>
+  </li>
+  <li class="entry">
+    <div>
+      <span class="entry__what">Lecturer</span>
+      <span class="entry__meta">Southeast University, Dhaka<br>Data Structures &middot; Algorithms &middot; Machine Learning &middot; Probability</span>
+    </div>
+    <span class="entry__when">2019&ndash;2020</span>
+  </li>
+  </ul>
 </section>
 
 <footer>
@@ -485,6 +534,8 @@
   <span>Built with Claude Code &middot; Last updated December 2026</span>
 </footer>
 
-</div>
+</main>
+
+<script src="site.js" defer></script>
 </body>
 </html>
