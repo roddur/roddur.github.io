@@ -163,7 +163,7 @@
     </figure>
     <div>
       <h3>Migration histories of metastatic cancers</h3>
-      <p>Metastasis causes most cancer deaths, but the routes cancer cells took between anatomical sites are never observed directly. They must be inferred by labeling the tumor's clone tree with the sites where each clone was found. <strong>MACH2</strong> (<em>Nature Methods</em>, 2026) finds not one but all migration histories that are optimal under a parsimony criterion, and outperforms existing methods on lung, prostate, breast, and ovarian cancer cohorts. In earlier work (<em>J. Comput. Biol.</em>, 2024), I showed that minimizing comigrations, migrations between the same pair of sites that may have happened at the same time, becomes NP-hard once those comigrations must be consistent with the timing implied by the tree, and solved the problem exactly with integer linear programming.</p>
+      <p>Metastasis is the leading cause of cancer-related deaths, and reconstructing how cancer cells migrate between anatomical sites is essential for understanding metastasis in individual patients. Given a tumor&rsquo;s clone tree, <a href="https://doi.org/10.1038/s41592-026-03321-5"><strong>MACH2</strong></a> (<em>Nature Methods</em>, 2026) enumerates all migration histories that are optimal under an ordered set of parsimony criteria. It outperforms existing methods on simulated data, and on lung, prostate, breast, and ovarian cancer data, it reveals substantial uncertainty and often recovers histories more consistent with orthogonal data than prior methods. In <a href="https://doi.org/10.1089/cmb.2023.0352">earlier work</a> (<em>J. Comput. Biol.</em>, 2024), I characterized the temporal relationships among comigrations, in which cells from distinct lineages migrate simultaneously from one site to another. I proved that inferring parsimonious, temporally consistent comigration histories is NP-hard and solved the problem exactly with integer linear programming.</p>
     </div>
   </div>
 
@@ -211,72 +211,80 @@
           <text x="191" y="206.5">hypermutation</text>
         </g>
       </svg>
-      <figcaption>A B cell lineage tree. Node color is the antibody isotype, changing at class switch events; diamonds along branches are somatic hypermutations.</figcaption>
+      <figcaption>A B cell lineage tree. Node color is the antibody isotype, changing at class switch events. Diamonds along branches are somatic hypermutations.</figcaption>
     </figure>
     <div>
       <h3>B cell clonal lineage trees</h3>
-      <p>An antibody response is evolution compressed into weeks: B cells mutate their antibody genes, get selected on binding affinity, and switch isotype to change the antibody's function. Reconstructing that history matters for vaccine response, autoimmunity, and B cell malignancies.</p>
-      <p>Most lineage methods read only the mutations and discard the isotype switches. <strong>TRIBAL</strong> uses both, from single-cell RNA sequencing data, recovering the expected trends of affinity maturation in a model system. Published in <em>Cell Genomics</em> (2024).</p>
+      <p>During an immune response, B cells evolve through two processes. Somatic hypermutation diversifies their antibody genes, and class switch recombination changes the antibody isotype. Most existing phylogenetic methods model only the first. I contributed to <a href="https://doi.org/10.1016/j.xgen.2024.100637"><strong>TRIBAL</strong></a> (<em>Cell Genomics</em>, 2024), which infers B cell clonal lineage trees from single-cell RNA sequencing data while modeling both processes. It reconstructs more accurate trees than existing methods on simulated data and recapitulates expected trends in a model affinity maturation system.</p>
+    </div>
+  </div>
+
+  <!-- ============ DISCO ============ -->
+  <div class="topic">
+    <figure>
+      <svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: a gene family tree with a duplication at its root, containing two copies of species A, B and C, is decomposed into two single-copy gene trees.">
+        <g stroke="var(--rule)" stroke-width="2" fill="none">
+          <line x1="160" y1="24" x2="95" y2="58"/>
+          <line x1="160" y1="24" x2="225" y2="58"/>
+          <line x1="95" y1="58" x2="72" y2="90"/>
+          <line x1="95" y1="58" x2="135" y2="118"/>
+          <line x1="72" y1="90" x2="52" y2="118"/>
+          <line x1="72" y1="90" x2="92" y2="118"/>
+          <line x1="225" y1="58" x2="202" y2="90"/>
+          <line x1="225" y1="58" x2="265" y2="118"/>
+          <line x1="202" y1="90" x2="182" y2="118"/>
+          <line x1="202" y1="90" x2="222" y2="118"/>
+          <line x1="95" y1="166" x2="76" y2="186"/>
+          <line x1="95" y1="166" x2="128" y2="212"/>
+          <line x1="76" y1="186" x2="60" y2="212"/>
+          <line x1="76" y1="186" x2="92" y2="212"/>
+          <line x1="225" y1="166" x2="206" y2="186"/>
+          <line x1="225" y1="166" x2="258" y2="212"/>
+          <line x1="206" y1="186" x2="190" y2="212"/>
+          <line x1="206" y1="186" x2="222" y2="212"/>
+        </g>
+        <rect x="152" y="16" width="16" height="16" fill="var(--accent)"/>
+        <circle cx="52" cy="118" r="10" fill="var(--site-p)"/>
+        <text x="52" y="121.5" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="600" fill="var(--bg)">A</text>
+        <circle cx="92" cy="118" r="10" fill="var(--site-m1)"/>
+        <text x="92" y="121.5" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="600" fill="var(--bg)">B</text>
+        <circle cx="135" cy="118" r="10" fill="var(--site-m2)"/>
+        <text x="135" y="121.5" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="600" fill="var(--bg)">C</text>
+        <circle cx="182" cy="118" r="10" fill="var(--site-p)"/>
+        <text x="182" y="121.5" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="600" fill="var(--bg)">A</text>
+        <circle cx="222" cy="118" r="10" fill="var(--site-m1)"/>
+        <text x="222" y="121.5" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="600" fill="var(--bg)">B</text>
+        <circle cx="265" cy="118" r="10" fill="var(--site-m2)"/>
+        <text x="265" y="121.5" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="600" fill="var(--bg)">C</text>
+        <circle cx="60" cy="212" r="9" fill="var(--site-p)"/>
+        <text x="60" y="215.5" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="600" fill="var(--bg)">A</text>
+        <circle cx="92" cy="212" r="9" fill="var(--site-m1)"/>
+        <text x="92" y="215.5" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="600" fill="var(--bg)">B</text>
+        <circle cx="128" cy="212" r="9" fill="var(--site-m2)"/>
+        <text x="128" y="215.5" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="600" fill="var(--bg)">C</text>
+        <circle cx="190" cy="212" r="9" fill="var(--site-p)"/>
+        <text x="190" y="215.5" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="600" fill="var(--bg)">A</text>
+        <circle cx="222" cy="212" r="9" fill="var(--site-m1)"/>
+        <text x="222" y="215.5" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="600" fill="var(--bg)">B</text>
+        <circle cx="258" cy="212" r="9" fill="var(--site-m2)"/>
+        <text x="258" y="215.5" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" font-weight="600" fill="var(--bg)">C</text>
+        <g stroke="var(--muted)" stroke-width="1.6" fill="none">
+          <line x1="160" y1="134" x2="160" y2="154"/>
+          <polyline points="155,149 160,155 165,149"/>
+        </g>
+        <text x="170" y="148" font-family="Inter,sans-serif" font-size="9.5" fill="var(--muted)">decompose</text>
+      </svg>
+      <figcaption>A gene family tree with a duplication (square) contains two copies of each species. Decomposing it yields single-copy trees that standard species tree methods can use.</figcaption>
+    </figure>
+    <div>
+      <h3>Species tree estimation</h3>
+      <p>Species trees are typically inferred from many gene trees. Gene duplication and loss complicate this, because a gene family tree can contain several copies of a gene per species. I contributed to <a href="https://doi.org/10.1093/sysbio/syab070"><strong>DISCO</strong></a> (<em>Systematic Biology</em>, 2022), which decomposes these multi-copy trees into single-copy trees. Established methods such as ASTRAL can then estimate the species tree. The approach is statistically consistent under the gene duplication and loss model, given correctly rooted and tagged gene family trees.</p>
     </div>
   </div>
 </section>
 </div>
 
 <div class="wrap">
-
-<section id="expertise">
-  <h2>Data &amp; Expertise</h2>
-  <div class="cols">
-    <div>
-      <h4>Sequencing data</h4>
-      <ul>
-        <li>Bulk whole-genome &amp; whole-exome</li>
-        <li>Long-read sequencing</li>
-        <li>Single-cell DNA (MissionBio Tapestri)</li>
-        <li>Single-cell RNA</li>
-        <li>B cell receptor repertoires</li>
-      </ul>
-    </div>
-    <div>
-      <h4>Biological domains</h4>
-      <ul>
-        <li>Intratumoral heterogeneity</li>
-        <li>Clonal architecture &amp; tumor phylogenetics</li>
-        <li>Genome rearrangements</li>
-        <li>Copy-number &amp; structural variation</li>
-        <li>Metastatic dissemination</li>
-        <li>Antibody affinity maturation</li>
-      </ul>
-    </div>
-    <div>
-      <h4>Tooling</h4>
-      <ul>
-        <li>Python, R, C++, Bash</li>
-        <li>PyTorch, scikit-learn, pandas</li>
-        <li>Nextflow, Snakemake, Git</li>
-        <li>Docker, Linux / HPC clusters</li>
-        <li>SAMtools, IGV</li>
-        <li>Gurobi, NetworkX</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="software">
-  <h2>Software</h2>
-  <div class="tool">
-    <h3><a href="https://github.com/elkebir-group/TraceBFB">TraceBFB</a></h3><span class="where">Python, C++</span>
-    <p>Reconstructs breakage&ndash;fusion&ndash;bridge histories, with fold-back deletions and translocations, from assembled tumor sequences and breakpoint graphs.</p>
-  </div>
-  <div class="tool">
-    <h3><a href="https://github.com/elkebir-group/MACH2">MACH2</a></h3><span class="where">Python, Gurobi</span>
-    <p>Enumerates the full space of optimal migration histories for metastatic cancers via integer linear programming.</p>
-  </div>
-  <div class="tool">
-    <h3><a href="https://github.com/elkebir-group/TRIBAL">TRIBAL</a></h3><span class="where">Python</span>
-    <p>Isotype-aware reconstruction of B cell clonal lineage trees from single-cell sequencing data.</p>
-  </div>
-</section>
 
 <section id="publications">
   <h2>Publications</h2>
@@ -289,12 +297,18 @@
     <div class="pills"><span class="pill">Submitted 2026</span></div>
   </div>
 
-  <h3 class="group">Selected</h3>
+  <h3 class="group">Published</h3>
 
   <div class="pub">
     <span class="authors"><span class="me">M.S. Roddur</span>, V. Ramavarapu, A. Bunkum, A. Huebner, R. Mineyev, N. McGranahan, S. Zaccaria, and M. El-Kebir.</span>
     <span class="title">Characterizing the Solution Space of Migration Histories of Metastatic Cancers with MACH2.</span>
     <div class="pills"><a class="pill pill--strong" href="https://doi.org/10.1038/s41592-026-03321-5">Nature Methods 23(12), 2468&ndash;2478 (2026)</a><a class="pill" href="https://doi.org/10.1007/978-3-031-90252-9_34">RECOMB 2025</a></div>
+  </div>
+
+  <div class="pub">
+    <span class="authors">S. Tuli, J. Sarker, <span class="me">M.S. Roddur</span>, A. Biswas, R. Nawar, T. Akter, M. Murad, and A. Sajib.</span>
+    <span class="title">Trajectory of Human Migration: Insights from Autosomal and Non-autosomal Variant Clustering Patterns.</span>
+    <div class="pills"><a class="pill" href="https://doi.org/10.5455/jabet.2025.12">J. Advanced Biotechnology and Experimental Therapeutics 8(1), 139 (2025)</a></div>
   </div>
 
   <div class="pub">
@@ -309,8 +323,6 @@
     <div class="pills"><a class="pill" href="https://doi.org/10.1089/cmb.2023.0352">J. Computational Biology 31(5), 396&ndash;415 (2024)</a><a class="pill" href="https://doi.org/10.4230/LIPIcs.WABI.2023.9">WABI 2023</a></div>
   </div>
 
-  <h3 class="group">Earlier work</h3>
-
   <div class="pub">
     <span class="authors">J. Willson, <span class="me">M.S. Roddur</span>, B. Liu, P. Zaharias, and T. Warnow.</span>
     <span class="title">DISCO: Species Tree Inference Using Multi-Copy Gene Family Tree Decomposition.</span>
@@ -322,13 +334,71 @@
     <span class="title">Comparing Methods for Species Tree Estimation With Gene Duplication and Loss.</span>
     <div class="pills"><a class="pill" href="https://doi.org/10.1007/978-3-030-74432-8_8">AlCoB 2021</a></div>
   </div>
+
+  <h3 class="group">Preprint</h3>
+
+  <div class="pub">
+    <span class="authors">P. Saha, A. Saha, <span class="me">M.S. Roddur</span>, S. Sikdar, N.H. Anik, R. Reaz, and M.S. Bayzid.</span>
+    <span class="title">STEQ: A Statistically Consistent Quartet Distance Based Species Tree Estimation Method.</span>
+    <div class="pills"><a class="pill" href="https://doi.org/10.64898/2026.02.27.708511">bioRxiv 2026</a></div>
+  </div>
+</section>
+
+<section id="software">
+  <h2>Software</h2>
+  <div class="tool">
+    <h3><a href="https://github.com/elkebir-group/TraceBFB">TraceBFB</a></h3><span class="where">Python, C++</span>
+    <p>Reconstructs breakage&ndash;fusion&ndash;bridge histories, with fold-back deletions and translocations, from assembled tumor sequences and breakpoint graphs.</p>
+  </div>
+  <div class="tool">
+    <h3><a href="https://github.com/elkebir-group/MACH2">MACH2</a></h3><span class="where">Python, Gurobi</span>
+    <p>Enumerates the full space of optimal migration histories for metastatic cancers via integer linear programming.</p>
+  </div>
+  <div class="tool">
+    <h3><a href="https://github.com/elkebir-group/PCCH">PCCH</a></h3><span class="where">Python, Gurobi</span>
+    <p>Infers parsimonious, temporally consistent comigration histories of metastatic cancers via integer linear programming.</p>
+  </div>
+</section>
+
+<section id="expertise">
+  <h2>Data &amp; Expertise</h2>
+  <div class="cols">
+    <div>
+      <h4>Sequencing data</h4>
+      <ul>
+        <li>Bulk whole-genome &amp; whole-exome (Illumina)</li>
+        <li>Long-read sequencing (PacBio, ONT)</li>
+        <li>Single-cell DNA (10x Genomics, MissionBio Tapestri)</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Methods</h4>
+      <ul>
+        <li>Combinatorial optimization &amp; integer linear programming</li>
+        <li>Graph algorithms</li>
+        <li>Computational complexity</li>
+        <li>Phylogenetic inference</li>
+        <li>Maximum-likelihood &amp; probabilistic modeling</li>
+        <li>Statistical inference</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Tooling</h4>
+      <ul>
+        <li>Python, R, C++, Bash</li>
+        <li>PyTorch, scikit-learn, pandas, matplotlib, seaborn, SAMtools, Gurobi, NetworkX</li>
+        <li>Nextflow, Snakemake, Git</li>
+        <li>Docker, Linux / HPC clusters</li>
+      </ul>
+    </div>
+  </div>
 </section>
 
 <section id="teaching">
   <h2>Teaching</h2>
   <div class="teach">
     <span class="role">Graduate Teaching Assistant</span>, University of Illinois Urbana-Champaign<br>
-    <span class="detail">Computational Cancer Genomics &middot; Data Structures</span>
+    <span class="detail">Computational Cancer Genomics &middot; Introduction to Bioinformatics &middot; Data Structures</span>
   </div>
   <div class="teach">
     <span class="role">Lecturer</span>, Southeast University, Dhaka &nbsp;<span class="detail">2019&ndash;2020</span><br>
