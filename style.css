@@ -190,6 +190,7 @@ p { margin: 0 0 16px; }
 .tool h3 { font-size: 1.05rem; margin: 0 0 4px; display: inline-block; }
 .tool .where { font-size: 0.82rem; color: var(--faint); margin-left: 10px; }
 .tool p { font-size: 0.94rem; color: var(--muted); margin: 0; }
+.tool .install { display: block; margin-top: 8px; padding: 6px 10px; border: 1px solid var(--rule); border-radius: 6px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.78rem; color: var(--text); white-space: pre; overflow-x: auto; }
 
 /* ---------- publications ---------- */
 
