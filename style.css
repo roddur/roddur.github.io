@@ -280,7 +280,6 @@ h1 {
   margin: 0;
   color: var(--muted);
   font-size: 1.15rem;
-  font-style: italic;
   line-height: 1.45;
 }
 
@@ -303,7 +302,7 @@ h1 {
 }
 
 .bio p { margin: 0 0 0.9em; }
-.bio p:last-child { margin-bottom: 0; color: var(--muted); }
+.bio p:last-child { margin-bottom: 0; }
 
 /* ---------- sections ---------- */
 
