@@ -220,6 +220,8 @@ h3.group:first-child { margin-top: 0; }
   white-space: nowrap;
 }
 .pill--strong { border-color: var(--accent); color: var(--accent); font-weight: 600; }
+a.pill { text-decoration: none; }
+a.pill:hover { border-color: var(--accent); color: var(--accent); }
 
 /* ---------- teaching ---------- */
 
