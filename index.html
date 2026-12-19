@@ -67,7 +67,7 @@
       <p class="status"><span class="status__dot" aria-hidden="true"></span><span><strong>On the job market.</strong> Available from May 2027 for postdoctoral, research faculty, and industry research positions.</span></p>
       <div class="bio">
   <p>I am a PhD candidate at the <a href="https://siebelschool.illinois.edu/">Siebel School of Computing and Data Science, University of Illinois Urbana-Champaign</a>, advised by <a href="https://www.el-kebir.net/">Mohammed El-Kebir</a>. Before that, I earned my B.Sc. at the <a href="https://cse.buet.ac.bd/">Department of Computer Science and Engineering, Bangladesh University of Engineering and Technology</a>, where I completed my undergraduate thesis with <a href="https://cse.buet.ac.bd/faculty/faculty_detail/bayzid">Md. Shamsuzzoha Bayzid</a>.</p>
-  <p>My research primarily focuses on cancer genomics, where I develop computational methods to reconstruct how tumors evolve and spread. Along this path, I have focused especially on large-scale genome rearrangements, such as breakage&ndash;fusion&ndash;bridge cycles and extrachromosomal DNA, that can amplify oncogenes and drive drug resistance, and on metastasis, where I infer how cancer cells migrate between anatomical sites. To do this, I work with bulk whole-genome, long-read, and single-cell DNA sequencing data from lung, prostate, breast, ovarian, and pancreatic cancer and from acute myeloid leukemia. I approach these questions with both combinatorial and probabilistic models, characterizing their computational complexity and solving them with integer linear programming, efficient graph algorithms, and maximum-likelihood inference. Beyond cancer, I have contributed to classical phylogenetics, through species tree estimation under gene duplication and loss, and to immunology, through inferring B cell lineage trees from single-cell sequencing data.</p>
+  <p>My research primarily focuses on cancer genomics, where I develop computational methods to reconstruct how tumors evolve and spread. Along this path, I have focused especially on large-scale genome rearrangements, such as breakage&ndash;fusion&ndash;bridge cycles and other complex rearrangements, that can amplify oncogenes and drive drug resistance, and on metastasis, where I infer how cancer cells migrate between anatomical sites. To do this, I work with bulk whole-genome, long-read, and single-cell DNA sequencing data from lung, prostate, breast, ovarian, and pancreatic cancer and from acute myeloid leukemia. I approach these questions with both combinatorial and probabilistic models, characterizing their computational complexity and solving them with integer linear programming, efficient graph algorithms, and maximum-likelihood inference. Beyond cancer, I have contributed to classical phylogenetics, through species tree estimation under gene duplication and loss, and to immunology, through B cell lineage tree inference from single-cell sequencing data.</p>
       </div>
     </div>
   </div>
@@ -161,7 +161,7 @@
     </figure>
     <div>
       <h3>Genome rearrangements</h3>
-      <p>Genome rearrangements are large-scale structural variants ranging from deletions, duplications, inversions, and translocations to complex rearrangements such as ecDNA and breakage&ndash;fusion&ndash;bridge (BFB) cycles. In cancer, they can amplify oncogenes, disrupt tumor suppressor genes, and contribute to drug resistance. I develop methods that infer rearrangement histories from sequencing data. My most recent method, <strong>TraceBFB</strong> (submitted, 2026), reconstructs BFB histories from long-read data, and I am extending this work to other classes of complex rearrangements.</p>
+      <p>Genome rearrangements are large-scale structural variants ranging from deletions, duplications, inversions, and translocations to complex rearrangements such as breakage&ndash;fusion&ndash;bridge (BFB) cycles. In cancer, they can amplify oncogenes, disrupt tumor suppressor genes, and contribute to drug resistance. I develop methods that infer rearrangement histories from sequencing data. My most recent method, <strong>TraceBFB</strong> (submitted, 2026), reconstructs BFB histories behind oncogene amplifications from long-read data. On six tumor cell lines, its reconstructions were consistent with 86% of long reads spanning multiple junctions, compared with at most 30% for existing methods. I am now extending this approach to other rearrangement types, including deletions, tandem duplications, and templated insertions.</p>
     </div>
   </div>
 
@@ -218,59 +218,7 @@
     </figure>
     <div>
       <h3>Migration histories of metastatic cancers</h3>
-      <p>Metastasis is the leading cause of cancer-related deaths, and reconstructing how cancer cells migrate between anatomical sites is essential for understanding metastasis in individual patients. Given a tumor&rsquo;s clone tree, <a href="https://doi.org/10.1038/s41592-026-03321-5"><strong>MACH2</strong></a> (<em>Nature Methods</em>, 2026) enumerates all migration histories that are optimal under an ordered set of parsimony criteria. It outperforms existing methods on simulated data, and on lung, prostate, breast, and ovarian cancer data, it reveals substantial uncertainty and often recovers histories more consistent with orthogonal data than prior methods. In <a href="https://doi.org/10.1089/cmb.2023.0352">earlier work</a> (<em>J. Comput. Biol.</em>, 2024), I characterized the temporal relationships among comigrations, in which cells from distinct lineages migrate simultaneously from one site to another. I proved that inferring parsimonious, temporally consistent comigration histories is NP-hard and solved the problem exactly with integer linear programming.</p>
-    </div>
-  </div>
-
-  <!-- ============ TRIBAL ============ -->
-  <div class="topic">
-    <figure>
-      <svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: a B cell lineage tree with nodes colored by antibody isotype and diamonds along the branches marking somatic hypermutation events.">
-        <g stroke="var(--rule)" stroke-width="2" fill="none">
-          <line x1="150" y1="30" x2="85" y2="97"/>
-          <line x1="150" y1="30" x2="225" y2="97"/>
-          <line x1="85" y1="97" x2="45" y2="166"/>
-          <line x1="85" y1="97" x2="120" y2="166"/>
-          <line x1="225" y1="97" x2="255" y2="166"/>
-        </g>
-
-        <g fill="var(--text)">
-          <rect x="124" y="48" width="6" height="6" transform="rotate(45 127 51)"/>
-          <rect x="101" y="72" width="6" height="6" transform="rotate(45 104 75)"/>
-          <rect x="177" y="52" width="6" height="6" transform="rotate(45 180 55)"/>
-          <rect x="203" y="75" width="6" height="6" transform="rotate(45 206 78)"/>
-          <rect x="66"  y="120" width="6" height="6" transform="rotate(45 69 123)"/>
-          <rect x="52"  y="145" width="6" height="6" transform="rotate(45 55 148)"/>
-          <rect x="99"  y="127" width="6" height="6" transform="rotate(45 102 130)"/>
-          <rect x="237" y="127" width="6" height="6" transform="rotate(45 240 130)"/>
-        </g>
-
-        <circle cx="150" cy="30"  r="12" fill="var(--site-p)"/>
-        <circle cx="85"  cy="97"  r="12" fill="var(--site-p)"/>
-        <circle cx="225" cy="97"  r="12" fill="var(--site-m1)"/>
-        <circle cx="45"  cy="166" r="12" fill="var(--site-p)"/>
-        <circle cx="120" cy="166" r="12" fill="var(--site-m1)"/>
-        <circle cx="255" cy="166" r="12" fill="var(--site-m2)"/>
-
-        <g font-family="Inter,sans-serif" font-size="9.5" fill="var(--muted)">
-          <circle cx="20" cy="203" r="5" fill="var(--site-p)"/>
-          <text x="31" y="206.5">IgM</text>
-
-          <circle cx="72" cy="203" r="5" fill="var(--site-m1)"/>
-          <text x="83" y="206.5">IgG</text>
-
-          <circle cx="124" cy="203" r="5" fill="var(--site-m2)"/>
-          <text x="135" y="206.5">IgA</text>
-
-          <rect x="177" y="200" width="6" height="6" transform="rotate(45 180 203)" fill="var(--text)"/>
-          <text x="191" y="206.5">hypermutation</text>
-        </g>
-      </svg>
-      <figcaption>A B cell lineage tree. Node color is the antibody isotype, changing at class switch events. Diamonds along branches are somatic hypermutations.</figcaption>
-    </figure>
-    <div>
-      <h3>B cell clonal lineage trees</h3>
-      <p>During an immune response, B cells evolve through two processes. Somatic hypermutation diversifies their antibody genes, and class switch recombination changes the antibody isotype. Most existing phylogenetic methods model only the first. I contributed to <a href="https://doi.org/10.1016/j.xgen.2024.100637"><strong>TRIBAL</strong></a> (<em>Cell Genomics</em>, 2024), which infers B cell clonal lineage trees from single-cell RNA sequencing data while modeling both processes. It reconstructs more accurate trees than existing methods on simulated data and recapitulates expected trends in a model affinity maturation system.</p>
+      <p>Metastasis is the leading cause of cancer-related deaths, and reconstructing how cancer cells migrate between anatomical sites is essential for understanding metastasis in individual patients. Given a tumor&rsquo;s clone tree, <a href="https://doi.org/10.1038/s41592-026-03321-5"><strong>MACH2</strong></a> (<em>Nature Methods</em>, 2026) introduces a new parsimony criterion and enumerates all migration histories that are optimal under an ordered set of parsimony criteria. It outperforms existing methods on simulated data, and on lung, prostate, breast, and ovarian cancer data, it reveals substantial uncertainty and often recovers histories more consistent with orthogonal data than prior methods. In <a href="https://doi.org/10.1089/cmb.2023.0352">earlier work</a> (<em>J. Comput. Biol.</em>, 2024), I characterized the temporal relationships among comigrations, in which cells from distinct lineages migrate simultaneously from one site to another. I proved that inferring parsimonious, temporally consistent comigration histories is NP-hard and solved the problem exactly with integer linear programming.</p>
     </div>
   </div>
 
@@ -333,7 +281,59 @@
     </figure>
     <div>
       <h3>Species tree estimation</h3>
-      <p>Species trees are typically inferred from many gene trees. Gene duplication and loss complicate this, because a gene family tree can contain several copies of a gene per species. I contributed to <a href="https://doi.org/10.1093/sysbio/syab070"><strong>DISCO</strong></a> (<em>Systematic Biology</em>, 2022), which decomposes these multi-copy trees into single-copy trees. Established methods such as ASTRAL can then estimate the species tree. The approach is statistically consistent under the gene duplication and loss model, given correctly rooted and tagged gene family trees.</p>
+      <p>Species trees are typically inferred from many gene trees. Gene duplication and loss complicate this, because a gene family tree can contain several copies of a gene per species. Contributions to this area include co-leading a comparison of leading methods under gene duplication and loss (<a href="https://doi.org/10.1007/978-3-030-74432-8_8">AlCoB, 2021</a>) and designing the algorithm in <a href="https://doi.org/10.1093/sysbio/syab070"><strong>DISCO</strong></a> (<em>Systematic Biology</em>, 2022) that splits multicopy gene family trees into single-copy trees, so that established methods such as ASTRAL can be applied. Further contributions are proofs that DISCO is statistically consistent under gene duplication and loss and that <a href="https://doi.org/10.64898/2026.02.27.708511"><strong>STEQ</strong></a>, a fast quartet-distance-based method, is statistically consistent under the multispecies coalescent.</p>
+    </div>
+  </div>
+
+  <!-- ============ TRIBAL ============ -->
+  <div class="topic">
+    <figure>
+      <svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram: a B cell lineage tree with nodes colored by antibody isotype and diamonds along the branches marking somatic hypermutation events.">
+        <g stroke="var(--rule)" stroke-width="2" fill="none">
+          <line x1="150" y1="30" x2="85" y2="97"/>
+          <line x1="150" y1="30" x2="225" y2="97"/>
+          <line x1="85" y1="97" x2="45" y2="166"/>
+          <line x1="85" y1="97" x2="120" y2="166"/>
+          <line x1="225" y1="97" x2="255" y2="166"/>
+        </g>
+
+        <g fill="var(--text)">
+          <rect x="124" y="48" width="6" height="6" transform="rotate(45 127 51)"/>
+          <rect x="101" y="72" width="6" height="6" transform="rotate(45 104 75)"/>
+          <rect x="177" y="52" width="6" height="6" transform="rotate(45 180 55)"/>
+          <rect x="203" y="75" width="6" height="6" transform="rotate(45 206 78)"/>
+          <rect x="66"  y="120" width="6" height="6" transform="rotate(45 69 123)"/>
+          <rect x="52"  y="145" width="6" height="6" transform="rotate(45 55 148)"/>
+          <rect x="99"  y="127" width="6" height="6" transform="rotate(45 102 130)"/>
+          <rect x="237" y="127" width="6" height="6" transform="rotate(45 240 130)"/>
+        </g>
+
+        <circle cx="150" cy="30"  r="12" fill="var(--site-p)"/>
+        <circle cx="85"  cy="97"  r="12" fill="var(--site-p)"/>
+        <circle cx="225" cy="97"  r="12" fill="var(--site-m1)"/>
+        <circle cx="45"  cy="166" r="12" fill="var(--site-p)"/>
+        <circle cx="120" cy="166" r="12" fill="var(--site-m1)"/>
+        <circle cx="255" cy="166" r="12" fill="var(--site-m2)"/>
+
+        <g font-family="Inter,sans-serif" font-size="9.5" fill="var(--muted)">
+          <circle cx="20" cy="203" r="5" fill="var(--site-p)"/>
+          <text x="31" y="206.5">IgM</text>
+
+          <circle cx="72" cy="203" r="5" fill="var(--site-m1)"/>
+          <text x="83" y="206.5">IgG</text>
+
+          <circle cx="124" cy="203" r="5" fill="var(--site-m2)"/>
+          <text x="135" y="206.5">IgA</text>
+
+          <rect x="177" y="200" width="6" height="6" transform="rotate(45 180 203)" fill="var(--text)"/>
+          <text x="191" y="206.5">hypermutation</text>
+        </g>
+      </svg>
+      <figcaption>A B cell lineage tree. Node color is the antibody isotype, changing at class switch events. Diamonds along branches are somatic hypermutations.</figcaption>
+    </figure>
+    <div>
+      <h3>B cell clonal lineage trees</h3>
+      <p>During an immune response, B cells evolve through two processes. Somatic hypermutation diversifies their antibody genes, and class switch recombination changes the antibody isotype. Most existing phylogenetic methods model only the first. I contributed to the theoretical analysis of class switch recombination in <a href="https://doi.org/10.1016/j.xgen.2024.100637"><strong>TRIBAL</strong></a> (<em>Cell Genomics</em>, 2024), which infers B cell clonal lineage trees from single-cell RNA sequencing data while modeling both processes. It reconstructs more accurate trees than existing methods on simulated data and recapitulates expected trends in a model affinity maturation system.</p>
     </div>
   </div>
 </section>
@@ -483,7 +483,6 @@
         <li>Bulk whole-genome &amp; whole-exome (Illumina)</li>
         <li>Long-read sequencing (PacBio, ONT)</li>
         <li>Single-cell DNA (10x Genomics, MissionBio Tapestri)</li>
-        <li>Single-cell RNA &amp; B cell receptor sequencing (10x Genomics)</li>
       </ul>
     </div>
     <div>
@@ -494,13 +493,13 @@
         <li>Computational complexity</li>
         <li>Phylogenetic inference</li>
         <li>Maximum-likelihood &amp; probabilistic modeling</li>
-        <li>Statistical inference</li>
+        <li>Statistical inference &amp; consistency proofs</li>
       </ul>
     </div>
     <div>
       <h4>Tooling</h4>
       <ul>
-        <li><span class="label">Languages</span> Python, R, C++, Bash</li>
+        <li><span class="label">Languages</span> Python, R, C/C++, Bash</li>
         <li><span class="label">Proof assistants</span> Lean, Rocq</li>
         <li><span class="label">Libraries</span> PyTorch, scikit-learn, pandas, matplotlib, seaborn, SAMtools, Gurobi, NetworkX</li>
         <li><span class="label">Workflows &amp; version control</span> Nextflow, Snakemake, Git</li>
