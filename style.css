@@ -385,6 +385,8 @@ h2 + h3.group { margin-top: 0; }
   margin: 0 0 3px;
 }
 .pub .authors { font-size: 0.95rem; color: var(--muted); line-height: 1.45; }
+.pub .authors sup { font-size: 0.7em; line-height: 0; }
+.pub-note { font-size: 0.85rem; color: var(--muted); margin-left: 0.5rem; align-self: center; }
 .pub .me { color: var(--text); font-weight: 600; }
 .pub .pills { margin-top: 8px; }
 
